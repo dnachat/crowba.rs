@@ -26,9 +26,9 @@
     ],
     status: [
       ["status","online","blink"],
-      ["species","crowgirl"],
-      ["mood","staticky"],
-      ["doing","perching on the modem"]
+      ["species",""],
+      ["mood","tweakin"],
+      ["doing","stupid shit on the internet"]
     ],
     facts: [
       ["name","RRRR"],
