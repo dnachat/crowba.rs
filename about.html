@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>crowba.rs ~ About Me!</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>🐦‍⬛</text></svg>">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="CHAR_SRC" viewBox="0 0 896 1152">
+    <image href="char.png" width="896" height="1152"/>
+    </symbol>
+    <symbol id="CHAR_CHIB" viewBox="0 0 460 507">
+    <image href="chibi.png" width="460" height="507"/>
+    </symbol>
+    <symbol id="SIG_A_SRC" viewBox="0 0 324 144">
+    <image href="sigils1.png" width="324" height="144"/>
+    </symbol>
+    <symbol id="SIG_B_SRC" viewBox="0 0 86 235">
+    <image href="sigils5.png" width="86" height="235"/>
+    </symbol><symbol id="SIG_C_SRC" viewBox="0 0 201 209">
+    <image href="sigils3.png" width="201" height="209"/>
+    </symbol>
+    <symbol id="SIG_D_SRC" viewBox="0 0 216 222">
+    <image href="sigils4.png" width="216" height="222"/>
+    </symbol>
+    <symbol id="CHAR2_SRC" viewBox="0 0 896 1022">
+    <image href="char2.png" width="896" height="1022"/>
+    </symbol>
+</defs></svg>
+<div id="dith"></div>
+<svg class="float" id="f1" viewBox="0 0 96 32"><use href="#SIG_A_SRC"/></svg>
+<svg class="float" id="f2" viewBox="0 0 96 32"><use href="#SIG_D_SRC"/></svg>
+<svg class="float" id="f3" viewBox="0 0 96 32"><use href="#SIG_B_SRC"/></svg>
+<svg class="float" id="f4" viewBox="0 0 32 40"><use href="#CHAR_CHIB"/></svg>
+
+<div id="frame">
+  <header>
+    <svg class="hsig" viewBox="0 0 96 32"><use href="#SIG_B_SRC"/></svg>
+    <h1>crowba.rs<small></small></h1>
+    <svg class="hchar" viewBox="0 0 32 40"><use href="#CHAR_CHIB"/></svg>
+  </header>
+  <div class="cols">
+    <aside id="side">
+      <div class="box"><div class="bd">
+        <div style="position: relative; display: inline-block;">
+          <svg class="sig-overlay" viewBox="0 0 96 32"><use href="#SIG_C_SRC"/></svg>
+          <svg class="portrait" viewBox="0 0 32 40"><use href="#CHAR_SRC"/></svg>
+        </div>
+        <p class="hello">hello! please log in so I<br>know you visited ♡</p>
+        <form onsubmit="return false">
+          <div class="field"><label>EMAIL:</label><input placeholder="you@you.com"></div>
+          <div class="field"><label>PASSWORD:</label><input type="password" placeholder="caw caw"></div>
+          <button class="btn">SUBMIT</button>
+        </form>
+      </div></div>
+      <div class="box"><div class="bh">navigation</div>
+        <div class="bd"><nav class="side" id="sidenav"></nav></div>
+      </div>
+      <div class="box"><div class="bh">calendar</div><div class="bd"><table class="cal" id="cal"></table></div></div>
+      <div class="box"><div class="bh">status</div>
+        <div class="bd statusbox"><div id="statlist"></div>
+        <div class="row"><span>time:</span><span id="now">…</span></div></div>
+      </div>
+    </aside>
+
+    <main id="main">
+    <link rel="stylesheet" href="site.css">
+    <div class="box">
+        <div class="bh">about me</div>
+        <div class="bd">
+        <svg class="stamp" viewBox="0 0 96 32"><use href="#SIG_B_SRC"/></svg>
+        <p>i'm the human on the other end of the screen! i build things! code, circuits and sometimes I make music or draw! the character all over the site is an example of my drawing heh..</p>
+        <p>this page is the plain-text version of me, kinda boring tbf.</p>
+        </div>
+    </div>
+    <div class="duo">
+        <div class="box"><div class="bh">biology</div><div class="bd facts" id="factlist"></div></div>
+        <div class="box"><div class="bh">shit i think is cool</div><div class="bd"><div class="likes" id="likelist"></div></div></div>
+    </div>
+    <div class="box"><div class="bh">contact me!</div>
+        <div class="bd badges">
+        <a class="b88" href="https://github.com/dnachat">GITHUB</a><a class="b88" href="https://discord.com/users/398875622677676054">DISCORD</a>
+        <a class="b88" href="mailto:jianless@outlook.com">EMAIL ME</a>
+        </div>
+    </div>
+    <div class="box welcome"><div class="bh">music I love</div>
+    <div class="bd">
+          <p>
+            I really love music! I listen and produce my own pretty often too...
+            I don't really have any genre's that I absolutely hate as every song has it's own little part that everyone can adore, regardless of how it's played.
+          </p>
+          
+          <p>
+            I listen to a lot of music, but I really love the following artists:
+            <ul>
+              <li>Jane Remover - One of my favourite artists and producers, I'd certainly say shes an aqired taste but if you can appreciate EDM then you can appreciate their work.</li>
+              <li>Defyer -  An artist I've listened to on soundcloud for a while, if you enjoy experimental house/older techno mixed with 80's tracks then you'd enjoy his work!</li>
+              <li>Xemnaschrist - Pretty much discovered an entire genre by accident on soundcloud, early 2000s music slaps what can i say!!</li>
+              <li>lvusm - Again another artist I love for that early 2000s production style, I genuinely don't know how they always cook so well on harmor in fl</li>
+              <li>JOYRYDE - An artist i've listened to since I was a kid, absolute legend of bass house/dub/trap production and deserves a lot more recognition in modern music</li>
+        
+              <li></li>
+            </ul>
+          These are all just a few of the artists I listen as of rn, so it's kinda just EDM and a bit of a mix... you can see my entire music library on my <a href="https://open.spotify.com/user/31fsgizb6rff52dsfk2er5grkrue">spotify</a> or my <a href="https://https://soundcloud.com/ryrxrxrz">soundcloud</a> if you want to see what I listen to and what I produce!
+          </p>
+          <svg class="wm" viewBox="0 0 32 40"><use href="#CHAR2_SRC"/></svg>
+    </div>
+        <div class="bd"></div></div>
+    </div>
+    </div>
+    </main>
+    <script>
+    (function(){
+    var C=window.CONTENT||{};
+    var f=document.getElementById('factlist');
+    (C.facts||[]).forEach(function(e){var r=document.createElement('div');r.className='row';
+        r.innerHTML='<span></span><span></span>';
+        r.children[0].textContent=e[0];r.children[1].textContent=e[1];f.appendChild(r);});
+    var l=document.getElementById('likelist');
+    (C.likes||[]).forEach(function(x){var s=document.createElement('span');s.textContent=x;l.appendChild(s);});
+    })();
+    </script>
+<script src="content.js"></script>
+<script src="site.js"></script>
+<script>
+(function(){
+  var C=window.CONTENT||{};
+  /* nav */
+  var here=location.pathname.replace(/index\.html$/,'/');
+  var el=document.getElementById('sidenav');
+  if(el)(C.nav||[]).forEach(function(n){
+    var a=document.createElement('a');a.href=n[1];a.textContent=n[0];
+    var p=n[1].split('#')[0].replace(/index\.html$/,'/')||'/';
+    if(p===here)a.setAttribute('aria-current','page');
+    el.appendChild(a);
+  });
+  /* vitals */
+  var f=document.getElementById('factlist');
+  if(f)(C.facts||[]).forEach(function(e){
+    var r=document.createElement('div');r.className='row';
+    r.innerHTML='<span></span><span></span>';
+    r.children[0].textContent=e[0];r.children[1].textContent=e[1];
+    f.appendChild(r);
+  });
+  /* likes */
+  var l=document.getElementById('likelist');
+  if(l)(C.likes||[]).forEach(function(x){
+    var s=document.createElement('span');s.textContent=x;l.appendChild(s);
+  });
+})();
+</script>
+</body>
+</html>

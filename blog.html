@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>crowba.rs ~ blog</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>🐦‍⬛</text></svg>">
+<link rel="stylesheet" href="site.css">
+</head>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="CHAR_SRC" viewBox="0 0 896 1152">
+    <image href="char.png" width="896" height="1152"/>
+    </symbol>
+    <symbol id="CHAR_CHIB" viewBox="0 0 460 507">
+    <image href="chibi.png" width="460" height="507"/>
+    </symbol>
+    <symbol id="SIG_A_SRC" viewBox="0 0 324 144">
+    <image href="sigils1.png" width="324" height="144"/>
+    </symbol>
+    <symbol id="SIG_B_SRC" viewBox="0 0 86 235">
+    <image href="sigils5.png" width="86" height="235"/>
+    </symbol><symbol id="SIG_C_SRC" viewBox="0 0 201 209">
+    <image href="sigils3.png" width="201" height="209"/>
+    </symbol>
+    <symbol id="SIG_D_SRC" viewBox="0 0 216 222">
+    <image href="sigils4.png" width="216" height="222"/>
+    </symbol>
+</defs></svg>
+<div id="dith"></div>
+<svg class="float" id="f1" viewBox="0 0 96 32"><use href="#SIG_A_SRC"/></svg>
+<svg class="float" id="f2" viewBox="0 0 96 32"><use href="#SIG_D_SRC"/></svg>
+<svg class="float" id="f3" viewBox="0 0 96 32"><use href="#SIG_B_SRC"/></svg>
+<svg class="float" id="f4" viewBox="0 0 32 40"><use href="#CHAR_CHIB"/></svg>
+<div id="frame">
+  <header>
+    <svg class="hsig" viewBox="0 0 96 32"><use href="#SIG_B_SRC"/></svg>
+    <h1>crowba.rs<small>blog page!</small></h1>
+    <svg class="hchar" viewBox="0 0 32 40"><use href="#CHAR_CHIB"/></svg>
+  </header>
+  <div class="cols">
+    <aside id="side">
+      <div class="box"><div class="bd">
+        <div style="position: relative; display: inline-block;">
+          <svg class="sig-overlay" viewBox="0 0 96 32"><use href="#SIG_C_SRC"/></svg>
+          <svg class="portrait" viewBox="0 0 32 40"><use href="#CHAR_SRC"/></svg>
+        </div>
+        <p class="hello">hello! please log in so I<br>know you visited ♡</p>
+        <form onsubmit="return false">
+          <div class="field"><label>EMAIL:</label><input placeholder="you@you.com"></div>
+          <div class="field"><label>PASSWORD:</label><input type="password" placeholder="caw caw"></div>
+          <button class="btn">SUBMIT</button>
+        </form>
+      </div></div>
+      <div class="box"><div class="bh">navigation</div>
+        <div class="bd"><nav class="side" id="sidenav"></nav></div>
+      </div>
+      <div class="box"><div class="bh">calendar</div><div class="bd"><table class="cal" id="cal"></table></div></div>
+      <div class="box"><div class="bh">status</div>
+        <div class="bd statusbox"><div id="statlist"></div>
+        <div class="row"><span>time:</span><span id="now">…</span></div></div>
+      </div>
+    </aside>
+    <main id="main">
+    <div class="box">
+        <div class="bh">blog posts</div>
+        <div class="bd" id="posts"></div>
+    </div>
+    </main>
+    <script src="blog.js"></script>
+    <link rel="stylesheet" href="site.css">
+    <script>
+    (function(){
+    var box=document.getElementById('posts');if(!box)return;
+    (window.POSTS||[]).forEach(function(p){
+        var d=document.createElement('div');d.className='post';
+        var m=document.createElement('div');m.className='meta';m.textContent=p[0];
+        var h=document.createElement('h3');h.textContent=p[1];
+        var b=document.createElement('p');b.textContent=p[2];
+        d.appendChild(m);d.appendChild(h);d.appendChild(b);
+        box.appendChild(d);
+    });
+    })();
+    </script>
+    <script src="content.js"></script>
+<script src="site.js"></script>
+<script>
+(function(){
+  var C=window.CONTENT||{};
+  var here=location.pathname.replace(/index\.html$/,'/');
+  var el=document.getElementById('sidenav');
+  if(el)(C.nav||[]).forEach(function(n){
+    var a=document.createElement('a');a.href=n[1];a.textContent=n[0];
+    var p=n[1].split('#')[0].replace(/index\.html$/,'/')||'/';
+    if(p===here)a.setAttribute('aria-current','page');
+    el.appendChild(a);
+  });
+  var pl=document.getElementById('projlist');
+  (C.projects||[]).forEach(function(p){
+    var d=document.createElement('div');d.className='proj';
+    var h=document.createElement('h3');
+    if(p.link){var a=document.createElement('a');a.href=p.link;a.textContent=p.name;h.appendChild(a);}
+    else h.textContent=p.name;
+    var para=document.createElement('p');para.textContent=p.desc;
+    var t=document.createElement('div');t.className='tags';
+    (p.stack||[]).forEach(function(s){var sp=document.createElement('span');sp.textContent=s;t.appendChild(sp);});
+    d.appendChild(h);d.appendChild(para);d.appendChild(t);pl.appendChild(d);
+  });
+  var st=document.getElementById('stacklist');
+  ["js","c/c++","python","esp32","css","linux","git"].forEach(function(x){
+    var s=document.createElement('span');s.textContent=x;st.appendChild(s);});
+})();
+</script>
+</body>
+</html>
